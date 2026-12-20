@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eng Amer Karim · AK125 — قافية / محلّل قافية القصيدة وبنك القوافي</title>
+<meta name="description" content="قافية: الصق أبياتك، والأداة تطلع روي كل سطر ونوع القافية ونظام القوافي، وتعلّم السطر اللي خرج عن القافية، مع بنك قوافي للبحث. أداة من Eng Amer Karim · AK125.">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Qafya/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Eng Amer Karim","identifier":"AK125","url":"https://eng-amer-karim.vercel.app/","jobTitle":"Engineer","sameAs":["https://github.com/amerkarimhm","https://www.youtube.com/@Elfolazy","https://www.instagram.com/amer_karim181","https://cv-amer.vercel.app/"]}
+</script>
+<style>
+:root{
+  --bg:#f8f6f1;--panel:#fffdf9;--ink:#1b1d23;--dim:#6b6f7a;--line:#e4ded2;
+  --teal:#1f6f8b;--teal2:#155a72;--sand:#efe9dd;--ok:#1f7a4d;--bad:#a8322d;--gold:#8a5a9e;--r:16px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI","Noto Naskh Arabic","Tahoma",system-ui,sans-serif;line-height:1.85;font-size:16px;
+  background-image:radial-gradient(880px 420px at 90% -8%,rgba(31,111,139,.10),transparent 62%),radial-gradient(700px 360px at 2% 2%,rgba(138,90,158,.07),transparent 60%);}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:40;background:rgba(248,246,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;gap:14px;padding:10px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(31,111,139,.14)}
+.badge{border:1px solid var(--line);background:#fff;border-radius:999px;padding:2px 10px;font-size:12px;letter-spacing:.06em;color:var(--dim);font-family:ui-monospace,monospace}
+nav.topnav{display:flex;gap:6px;margin-inline-start:auto;flex-wrap:wrap}
+nav.topnav a{padding:6px 10px;border-radius:10px;font-size:14px;color:var(--dim)}
+nav.topnav a:hover{background:#fff;color:var(--teal);text-decoration:none}
+button{font-family:inherit;font-size:15px;cursor:pointer}
+.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:10px 16px;transition:.15s}
+.btn:hover{border-color:#cbc4b6;transform:translateY(-1px)}
+.btn.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn.primary:hover{background:var(--teal2)}
+.btn.ghost{background:transparent}
+.hero{padding:30px 0 8px;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.hero h1{font-size:34px;line-height:1.45;margin:0 0 10px}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p{margin:0 0 16px;color:#3b3f49}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;color:var(--dim)}
+.scene{position:relative;height:210px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);overflow:hidden;box-shadow:0 10px 26px rgba(27,29,35,.06)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.scene .cap{position:absolute;bottom:8px;inset-inline-start:12px;font-size:12px;color:var(--dim)}
+.scene .cap b{color:var(--teal)}
+section{padding:26px 0 6px}
+h2{font-size:24px;margin:0 0 6px}
+.sub{color:var(--dim);margin:0 0 16px;font-size:15px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:18px;box-shadow:0 6px 18px rgba(27,29,35,.05)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;color:var(--dim)}
+.filters button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.qcard{border:1px solid var(--line);background:#fff;border-radius:var(--r);padding:18px;box-shadow:0 8px 22px rgba(27,29,35,.06)}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.qtype{font-size:12px;color:var(--teal);border:1px solid rgba(31,111,139,.3);background:rgba(31,111,139,.07);border-radius:999px;padding:2px 10px}
+.qcount{font-size:13px;color:var(--dim)}
+.qtext{font-size:21px;line-height:2.1;margin:6px 0 16px}
+.blank{display:inline-block;min-width:110px;border-bottom:2px dashed var(--gold);text-align:center;color:var(--gold)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{text-align:center;border:1px solid var(--line);background:#fffdf8;border-radius:12px;padding:14px;font-size:19px;transition:.15s}
+.opt:hover:not(.done){border-color:var(--teal);background:#f6fbfd}
+.opt.ok{border-color:var(--ok);background:#eefaf2}
+.opt.no{border-color:var(--bad);background:#fdeeed}
+.fb{margin-top:14px;font-size:15px;min-height:26px;line-height:1.9}
+.fb.ok{color:var(--ok)}
+.fb.no{color:var(--bad)}
+.fb .rule{display:block;color:#3b3f49;margin-top:6px;font-size:14.5px;background:var(--sand);border-radius:10px;padding:10px 12px}
+.prog{height:8px;background:var(--sand);border-radius:999px;overflow:hidden;margin-top:14px}
+.prog i{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.score{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:14px;color:var(--dim)}
+.score b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:start;vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:13px}
+.w{color:var(--teal);font-weight:700}
+code{font-family:ui-monospace,monospace;font-size:13px;background:var(--sand);border-radius:6px;padding:1px 6px;direction:ltr;display:inline-block}
+details{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:600}
+details p{color:#3b3f49;margin:8px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.kpi{border:1px solid var(--line);background:#fff;border-radius:14px;padding:12px 14px;text-align:center}
+.kpi .n{font-size:24px;font-weight:700;direction:ltr;unicode-bidi:isolate}
+.kpi .l{font-size:12px;color:var(--dim)}
+td.empty{color:var(--dim);text-align:center;padding:22px 8px}
+input[type=text]{outline:none}
+input[type=text]:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(31,111,139,.14)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:22px 0 34px;color:var(--dim);font-size:14px}
+.frow{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr;gap:14px;padding-top:18px}
+  .hero h1{font-size:26px}
+  .scene{height:170px}
+  .opts{grid-template-columns:1fr}
+  nav.topnav{width:100%;margin-inline-start:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  nav.topnav a{white-space:nowrap}
+  h2{font-size:21px}
+  .qtext{font-size:19px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap topbar">
+    <span class="brand"><span class="dot"></span>Eng Amer Karim</span>
+    <span class="badge">AK125</span>
+    <nav class="topnav">
+      <a href="#tahlil">التحليل</a>
+      <a href="#bank">بنك القوافي</a>
+      <a href="#qawaid">إزاي بيحسب</a>
+      <a href="#asela">أسئلة</a>
+    </nav>
+    <button class="btn ghost" id="sndBtn" type="button">الصوت: مقفول</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>الصق أبياتك، وشوف <em>القافية</em> ماشية صح ولا كسرت</h1>
+      <p>الأداة بتقرا آخر كلمة في كل سطر، وتطلع روي السطر ونوع القافية (مطلقة أو مقيدة)، وبتدي كل قافية حرف، وبتوريك السطر اللي خرج عن القافية. وكمان بنك قوافي: تكتب كلمة وتشوف كلمات تانية على نفس نهايتها.</p>
+      <div class="chips">
+        <span class="chip">روي كل سطر</span>
+        <span class="chip">نظام القوافي أ ب أ</span>
+        <span class="chip">كشف السطر الشاذ</span>
+        <span class="chip">بنك قوافي</span>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 320 210" preserveAspectRatio="none">
+        <g id="lns" fill="#ded8cb">
+          <rect x="40" y="34" width="190" height="9" rx="4"/>
+          <rect x="40" y="66" width="170" height="9" rx="4"/>
+          <rect x="40" y="98" width="200" height="9" rx="4"/>
+          <rect x="40" y="130" width="160" height="9" rx="4"/>
+        </g>
+        <g id="ends">
+          <rect x="244" y="32" width="34" height="13" rx="6" fill="#1f6f8b" opacity=".2"/>
+          <rect x="244" y="64" width="34" height="13" rx="6" fill="#1f6f8b" opacity=".2"/>
+          <rect x="244" y="96" width="34" height="13" rx="6" fill="#1f6f8b" opacity=".2"/>
+          <rect x="244" y="128" width="34" height="13" rx="6" fill="#8a5a9e" opacity=".35"/>
+        </g>
+        <path d="M261 44 C 290 70, 290 90, 261 106" stroke="#1f6f8b" stroke-width="1.6" fill="none" opacity=".55"/>
+      </svg>
+      <span class="cap">آخر كلمة في كل سطر، <b>هي القافية</b></span>
+    </div>
+  </section>
+
+  <section id="tahlil">
+    <h2>التحليل</h2>
+    <p class="sub">اكتب كل بيت في سطر لوحده. الأداة بتاخد آخر كلمة في السطر وتحسب منها القافية.</p>
+    <div class="card">
+      <textarea id="txt" placeholder="اكتب الأبيات هنا، كل سطر في سطر…"></textarea>
+      <div class="row">
+        <button class="btn primary" id="goBtn" type="button">حلّل القافية</button>
+        <button class="btn" id="demoBtn" type="button">أبيات تجريبية</button>
+        <button class="btn" id="clearBtn" type="button">امسح</button>
+        <button class="btn ghost" id="copyBtn" type="button">انسخ النتيجة</button>
+      </div>
+      <div class="kpis" id="kpis">
+        <div class="kpi"><div class="n" id="kLines">0</div><div class="l" id="lLines">سطر</div></div>
+        <div class="kpi"><div class="n" id="kKeys">0</div><div class="l" id="lKeys">قافية</div></div>
+        <div class="kpi"><div class="n" id="kOut">0</div><div class="l" id="lOut">سطر خارج</div></div>
+        <div class="kpi"><div class="n" id="kRawi">—</div><div class="l">الروي الغالب</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="natayeg">
+    <h2>النتيجة</h2>
+    <p class="sub">لكل سطر: آخر كلمة، الروي، القافية، والحرف اللي بيمثلها في نظام القوافي.</p>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>#</th><th>آخر كلمة</th><th>الروي</th><th>القافية</th><th>النوع</th><th>الحرف</th></tr>
+        </thead>
+        <tbody id="rows">
+          <tr><td colspan="6" class="empty">لسه مفيش تحليل. الصق الأبيات فوق واضغط «حلّل القافية».</td></tr>
+        </tbody>
+      </table>
+      <p class="sub" id="verdict" style="margin-top:14px"></p>
+    </div>
+  </section>
+
+  <section id="bank">
+    <h2>بنك القوافي</h2>
+    <p class="sub">اكتب كلمة، والأداة تدوّر في بنك كلمات مدمج على كلمات بنفس النهاية.</p>
+    <div class="card">
+      <div class="row" style="margin-top:0">
+        <input id="bankIn" type="text" placeholder="اكتب كلمة… مثال: كتاب" style="flex:1;min-width:200px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-family:inherit;font-size:16px">
+        <button class="btn primary" id="bankBtn" type="button">دوّر على قافية</button>
+      </div>
+      <p class="sub" id="bankInfo" style="margin:12px 0 6px">البنك فيه <b id="bankCount">0</b> كلمة.</p>
+      <div id="bankOut" class="chips"></div>
+    </div>
+  </section>
+
+  <section id="qawaid">
+    <h2>إزاي بيحسب</h2>
+    <p class="sub">القواعد مكتوبة صريحة، عشان تعرف الحكم جاي من إيه.</p>
+    <div class="card">
+      <table>
+        <tr><th>الخطوة</th><th>القاعدة</th></tr>
+        <tr><td>تقسيم الأبيات</td><td>كل سطر = بيت واحد. السطر الفاضي بيتجاهل.</td></tr>
+        <tr><td>آخر كلمة</td><td>بتتاخد من آخر السطر بعد شيل علامات الترقيم.</td></tr>
+        <tr><td>الروي</td><td>آخر حرف صحيح في الكلمة، بعد شيل حروف المد في الآخر (ا، و، ي، ى) وشيل التاء المربوطة والهاء.</td></tr>
+        <tr><td>القافية</td><td>من حرف الروي لآخر الكلمة، بعد شيل التشكيل. الكلمات اللي نهايتها زي بعض بتاخد نفس القافية.</td></tr>
+        <tr><td>النوع</td><td>مطلقة لو الكلمة بتنتهي بحرف مد (ا، و، ي)، ومقيدة لو بتنتهي بحرف ساكن.</td></tr>
+        <tr><td>نظام القوافي</td><td>أول قافية تاخد «أ»، والتانية «ب»، وهكذا. السطر اللي قافيته مختلفة عن الأغلبية بيتعلّم كسطر خارج.</td></tr>
+      </table>
+      <p class="sub" style="margin-top:12px">ملاحظة: الحساب على الحروف المكتوبة، فلو الكلمة متشكّلة أو فيها همزة على نبرة، النتيجة بتتبع شكل الكتابة. الأداة استرشادية للشاعر، مش حكم نهائي على الوزن.</p>
+    </div>
+  </section>
+
+  <section id="asela">
+    <h2>أسئلة</h2>
+    <details><summary>الأداة بتقيس الوزن كمان؟</summary><p>لأ. هي بتشتغل على القافية بس: آخر كلمة في كل سطر. الوزن (التفعيلات) حاجة تانية ومحتاج تقطيع مختلف.</p></details>
+    <details><summary>ليه سطر اتعلّم إنه خارج القافية؟</summary><p>لأن نهاية آخر كلمة فيه مختلفة عن نهاية أغلب الأسطر. لو كنت قاصد كسر القافية، ده اختيارك؛ الأداة بتوريك الفرق بس.</p></details>
+    <details><summary>ينفع أكتب نص نثري؟</summary><p>ينفع تقنيًا، بس النتيجة هتبقى بلا معنى، لأن الأداة مبنية على فكرة إن كل سطر بيقفّي مع اللي بعده.</p></details>
+    <details><summary>بنك الكلمات بيتبعت لحد؟</summary><p>لأ. البنك مدمج في الصفحة، وكل الحساب بيحصل في المتصفح.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap frow">
+    <span>Eng Amer Karim · AK125</span>
+    <span>
+      <a href="https://eng-amer-karim.vercel.app/">الموقع</a> ·
+      <a href="https://cv-amer.vercel.app/">السيرة</a> ·
+      <a href="https://github.com/amerkarimhm">GitHub</a>
+    </span>
+  </div>
+</footer>
+<script>
+(function(){
+"use strict";
+var $=function(s){return document.querySelector(s)};
+var LONG="اويى";
+var LETTERS=["أ","ب","ج","د","هـ","و","ز","ح","ط"];
+var BANK=("كتاب باب شباب سحاب غياب جواب عتاب رحاب تراب هضاب ذئاب أنياب أحباب\nسماء بناء دعاء رجاء نداء ضياء بقاء فناء غناء حياء\nجميل دليل طويل نبيل أصيل رحيل مقيل سبيل\nقلب قرب حب درب كتب ذهب نسب عجب طرب\nسماء هناء صفاء وفاء\nليل سيل نيل خيل فيل\nنور حور زهور عطور بدور سطور\nكبير صغير كثير خطير أسير\nجميل جليل\nماء هواء دواء شفاء\nعقل نقل عدل فضل مثل\nقلم علم حلم كلم\nكلام سلام تمام غمام زحام\nعيون فنون شجون ظنون\nبيت زيت وقت صمت موت\nشمس همس لمس عكس\nنهر شهر قهر سحر\nبحر فجر صبر نصر\nقمر سمر حجر مطر\nرمل أمل عمل جبل\nكأس رأس بأس يأس\nجبل حمل أمل\nحكاية بداية نهاية رواية\nأمانينا حكايتنا دنيانا ليالينا\nسعادة شهادة إرادة\nقلوب دروب عيوب\nنجوم علوم رسوم\nأشجار أنهار أزهار\nصديق رفيق طريق دقيق\n").trim().split(/\s+/);
+
+function clean(w){return (w||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"")}
+function lettersOnly(w){return clean(w).replace(/[^\u0621-\u064A]/g,"")}
+function lastWord(line){
+  var s=(line||"").trim().replace(/[^\u0621-\u064A\s]+$/,"").trim();
+  var p=s.split(/\s+/).filter(function(x){return x.length});
+  return p.length?p[p.length-1]:"";
+}
+function rawiIndex(w){
+  var i=w.length-1;
+  while(i>=0&&(LONG.indexOf(w[i])>=0||w[i]==="ة"||w[i]==="ه")) i--;
+  return i;
+}
+function analyzeWord(word){
+  var w=lettersOnly(word);
+  if(!w)return null;
+  var i=rawiIndex(w);
+  if(i<0)i=0;
+  var rawi=w[i], key=w.slice(i);
+  var last=w[w.length-1];
+  var type=(LONG.indexOf(last)>=0)?"مطلقة":"مقيدة";
+  return {word:word,rawi:rawi,key:key,type:type};
+}
+function analyze(text){
+  var lines=(text||"").split(/\n+/).map(function(l){return l.trim()}).filter(function(l){return l.length});
+  var rows=[],keys=[],counts={};
+  lines.forEach(function(l){
+    var lw=lastWord(l), a=analyzeWord(lw);
+    if(!a)return;
+    rows.push({line:l,word:lw,rawi:a.rawi,key:a.key,type:a.type});
+    if(!counts[a.key]){counts[a.key]=0;keys.push(a.key)}
+    counts[a.key]++;
+  });
+  var dominant=keys.slice().sort(function(a,b){return counts[b]-counts[a]})[0]||"";
+  var letterOf={};
+  keys.forEach(function(k,i){letterOf[k]=LETTERS[i%LETTERS.length]});
+  rows.forEach(function(r){r.letter=letterOf[r.key];r.out=(r.key!==dominant)});
+  return {rows:rows,keys:keys,counts:counts,dominant:dominant,outCount:rows.filter(function(r){return r.out}).length};
+}
+function pl(n,f){
+  if(n===0)return f.zero; if(n===1)return f.one; if(n===2)return f.two; if(n<=10)return f.few; return f.many;
+}
+var F={
+  satr:{zero:"سطر",one:"سطر واحد",two:"سطرين",few:"أسطر",many:"سطرًا"},
+  qafya:{zero:"قافية",one:"قافية واحدة",two:"قافيتين",few:"قوافي",many:"قافية"},
+  kharig:{zero:"سطر خارج القافية",one:"سطر خارج القافية",two:"سطرين خارج القافية",few:"أسطر خارج القافية",many:"سطرًا خارج القافية"}
+};
+function render(text){
+  var r=analyze(text), tb=$("#rows");
+  tb.innerHTML="";
+  if(!r.rows.length){
+    tb.innerHTML='<tr><td colspan="6" class="empty">لسه مفيش تحليل. الصق الأبيات فوق واضغط «حلّل القافية».</td></tr>';
+    $("#kLines").textContent="0";$("#kKeys").textContent="0";$("#kOut").textContent="0";$("#kRawi").textContent="—";
+    $("#lLines").textContent=F.satr.zero;$("#lKeys").textContent=F.qafya.zero;$("#lOut").textContent=F.kharig.zero;
+    $("#verdict").textContent="";
+    return r;
+  }
+  r.rows.forEach(function(row,i){
+    var tr=document.createElement("tr");
+    tr.innerHTML="<td>"+(i+1)+"</td><td>"+row.word+"</td><td>"+row.rawi+"</td><td>"+row.key+"</td><td>"+row.type+"</td><td>"+(row.out?"<b style=\"color:#a8322d\">"+row.letter+"</b>":row.letter)+"</td>";
+    tb.appendChild(tr);
+  });
+  $("#kLines").textContent=String(r.rows.length);
+  $("#kKeys").textContent=String(r.keys.length);
+  $("#kOut").textContent=String(r.outCount);
+  $("#kRawi").textContent=r.dominant?r.rows.filter(function(x){return x.key===r.dominant})[0].rawi:"—";
+  $("#lLines").textContent=pl(r.rows.length,F.satr);
+  $("#lKeys").textContent=pl(r.keys.length,F.qafya);
+  $("#lOut").textContent=pl(r.outCount,F.kharig);
+  var msg;
+  if(!r.outCount) msg="كل الأسطر على نفس القافية «"+r.dominant+"» — مفيش سطر خارج.";
+  else msg=pl(r.outCount,{zero:"",one:"سطر واحد",two:"سطرين",few:r.outCount+" أسطر",many:r.outCount+" سطرًا"})+" خارج القافية الغالبة «"+r.dominant+"».";
+  $("#verdict").textContent=msg;
+  return r;
+}
+var sndOn=false,ac=null;
+function beep(f){
+  if(!sndOn)return;
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    var o=ac.createOscillator(),g=ac.createGain();
+    o.type="sine";o.frequency.value=f;g.gain.value=0.05;
+    o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+0.09);
+  }catch(e){}
+}
+$("#sndBtn").addEventListener("click",function(){sndOn=!sndOn;this.textContent=sndOn?"الصوت: شغال":"الصوت: مقفول";if(sndOn)beep(520)});
+var DEMO="وقفنا أمام البحر نكتب حكايتنا\nوحملنا مع الأمواج كل أمانينا\nزرعنا على الشطآن حبًّا وسكينة\nوعشنا على ذكرى تزيد يقينا";
+$("#demoBtn").addEventListener("click",function(){$("#txt").value=DEMO;render(DEMO)});
+$("#goBtn").addEventListener("click",function(){render($("#txt").value)});
+$("#clearBtn").addEventListener("click",function(){$("#txt").value="";render("")});
+$("#copyBtn").addEventListener("click",function(){
+  var r=analyze($("#txt").value);
+  var t=r.rows.map(function(x,i){return (i+1)+") "+x.word+" — روي "+x.rawi+" — قافية "+x.key+" ("+x.type+")"+(x.out?" — خارج القافية":"")}).join("\n");
+  t=t?t+"\n\n"+$("#verdict").textContent:"مفيش نتيجة لسه.";
+  var done=function(){var b=$("#copyBtn");b.textContent="اتنسخت";setTimeout(function(){b.textContent="انسخ النتيجة"},1400)};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fb(t,done)})}else fb(t,done);
+});
+function fb(t,cb){var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}document.body.removeChild(a);cb()}
+function bankSearch(q){
+  var a=analyzeWord(q), out=$("#bankOut");
+  out.innerHTML="";
+  if(!a||!a.key){$("#bankInfo").textContent="اكتب كلمة الأول.";return []}
+  var hits=BANK.filter(function(w){var b=analyzeWord(w);return b&&b.key===a.key&&lettersOnly(w)!==lettersOnly(q)});
+  $("#bankInfo").innerHTML="قافية «"+a.key+"» — روي «"+a.rawi+"» — النوع: "+a.type+" — لقيت <b>"+hits.length+"</b> كلمة.";
+  if(!hits.length){out.innerHTML='<span class="chip">مفيش كلمة في البنك بنفس النهاية</span>';return []}
+  hits.forEach(function(w){var s=document.createElement("span");s.className="chip";s.textContent=w;out.appendChild(s)});
+  return hits;
+}
+$("#bankBtn").addEventListener("click",function(){bankSearch($("#bankIn").value)});
+$("#bankIn").addEventListener("keydown",function(e){if(e.key==="Enter")bankSearch(this.value)});
+$("#bankCount").textContent=String(BANK.length);
+var t=0;
+setInterval(function(){
+  t++;
+  var e=document.querySelectorAll("#ends rect");
+  for(var i=0;i<e.length;i++){
+    e[i].setAttribute("opacity",(i===t%4)?"0.6":"0.2");
+  }
+},600);
+window.__qafya={
+  analyze:function(text){return analyze(text)},
+  analyzeWord:analyzeWord,
+  bankSearch:bankSearch,
+  bankSize:BANK.length,
+  run:function(text){return render(text||DEMO)},
+  state:function(){return {lines:$("#kLines").textContent,keys:$("#kKeys").textContent,out:$("#kOut").textContent,rawi:$("#kRawi").textContent}}
+};
+render("");
+})();
+</script>
+</body>
+</html>
